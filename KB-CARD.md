@@ -6,7 +6,7 @@
 - Дата: 29.12.2026
 - Автор: Холошин Іван Андрійович, група ПЗПІ-23-2, e-mail ivan.kholoshyn@nure.ua
 - Ліцензія нотаток: CC BY 4.0; ліцензія коду: MIT
-- Посилання на архіви: сховище – <посилання на архів сховища>; репозиторій – <посилання на архів репозиторію>
+- Посилання на архіви: сховище – https://drive.google.com/file/d/1A0XzZefwwhb-Yf_pikxZyoX3aSX4aG3v/view?usp=sharing; репозиторій – https://drive.google.com/file/d/1JrrSeiPr4q7brk6LPUqi00XK12TlA830/view?usp=sharing
 
 ## 2. Призначення
 - Предметна область: MLOps
