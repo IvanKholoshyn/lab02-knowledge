@@ -1,0 +1,30 @@
+{
+  "goal": "Які пороги PSI прийняті в моїй базі знань і що робити при їх перевищенні?",
+  "stop_reason": "finish",
+  "steps": 2,
+  "llm_calls": 2,
+  "embedding_calls": 1,
+  "final_answer": "У базі знань прийняті такі пороги PSI:\n- До 0.1: усе стабільно [[Population Stability Index#Які пороги PSI і що робити при перевищенні?]].\n- До 0.2: є помірні зміни [[Population Stability Index#Які пороги PSI і що робити при перевищенні?]].\n- Понад 0.2: сильний зсув [[Population Stability Index#Які пороги PSI і що робити при перевищенні?]].\n\nПри перевищенні порогів рекомендується спочатку перевірити вхідні дані на помилки, а якщо все правильно — перенавчити модель на нових даних [[Population Stability Index#Які пороги PSI і що робити при перевищенні?]].",
+  "trace": [
+    {
+      "step": 1,
+      "action": "search_knowledge",
+      "arguments": {
+        "query": "PSI пороги перевищення"
+      },
+      "decision_summary": "Шукаю інформацію про пороги PSI та дії при їх перевищенні.",
+      "observation": "<fragment source=\"[[Population Stability Index#Які пороги PSI і що робити при перевищенні?]]\" path=\"Дрейф даних/Population Stability Index.md\" distance=\"0.212\">\nЗазвичай орієнтуються на три зони. До 0.1 усе стабільно, до 0.2 є помірні зміни, а понад 0.2 - сильний зсув. При перевищенні краще перевірити вхідні дані на помилки, та якщо все правильно перенавчати модель на нових даних.\n</fragment>\n<fragment source=\"[[Population Stability Index#Population Stability Index]]\" path=\"Дрейф даних/Population Stability Index.md\" distance=\"0.293\">\nPSI - це метрика, яка показує зміну розподілу нових даних у порівнянні із тими, на яких модель навчалась. Вона потрібна для того, щоб вчасно помітити дрейф даних.\n</fragment>\n<fragment source=\"[[Population Stability Index#Як обчислюють PSI?]]\" path=\"Дрейф даних/Population Stability Index.md\" distance=\"0.306\">\nДля обчислення беруть старий та новий набори даних, та розбивають на інтервали (біни). Для кожного інтервалу рахують різницю часток та множать на натуральний логарифм їхнього відношення. У підсумку сумують усі числа.\n</fragment>\n<fragment source=\"[[Population Stability Index#Пов'язані нотатки]]\" path=\"Дрейф даних/Population Stability Index.md\" distance=\"0.338\">\n- Дрейф даних\n</fragment>",
+      "seconds": 1.17
+    },
+    {
+      "step": 2,
+      "action": "finish",
+      "arguments": {
+        "answer": "У базі знань прийняті такі пороги PSI:\n- До 0.1: усе стабільно [[Population Stability Index#Які пороги PSI і що робити при перевищенні?]].\n- До 0.2: є помірні зміни [[Population Stability Index#Які пороги PSI і що робити при перевищенні?]].\n- Понад 0.2: сильний зсув [[Population Stability Index#Які пороги PSI і що робити при перевищенні?]].\n\nПри перевищенні порогів рекомендується спочатку перевірити вхідні дані на помилки, а якщо все правильно — перенавчити модель на нових даних [[Population Stability Index#Які пороги PSI і що робити при перевищенні?]]."
+      },
+      "decision_summary": "Знайдено всю необхідну інформацію про пороги PSI та дії при їх перевищенні у нотатке Population Stability Index.",
+      "observation": null,
+      "seconds": 0.87
+    }
+  ]
+}

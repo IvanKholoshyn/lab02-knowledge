@@ -1,0 +1,176 @@
+{
+  "k": 4,
+  "hit_at_k": 1.0,
+  "mrr": 1.0,
+  "out_of_scope_accepted": 0,
+  "max_distance": 0.45,
+  "rows": [
+    {
+      "query": "Які етапи проходить ML-модель від задачі до експлуатації?",
+      "expected": [
+        "Життєвий цикл/Життєвий цикл ML-моделі.md",
+        "Життєвий цикл/CRISP-ML(Q).md"
+      ],
+      "top": [
+        "Життєвий цикл/Життєвий цикл ML-моделі.md",
+        "Життєвий цикл/Життєвий цикл ML-моделі.md",
+        "Життєвий цикл/CRISP-ML(Q).md"
+      ],
+      "rank": 1,
+      "best_distance": 0.19
+    },
+    {
+      "query": "Навіщо версіонувати дані та моделі?",
+      "expected": [
+        "Життєвий цикл/Версіонування даних і моделей.md"
+      ],
+      "top": [
+        "Життєвий цикл/Версіонування даних і моделей.md",
+        "Життєвий цикл/Версіонування даних і моделей.md",
+        "Життєвий цикл/Версіонування даних і моделей.md"
+      ],
+      "rank": 1,
+      "best_distance": 0.201
+    },
+    {
+      "query": "Як автоматизувати перенавчання моделі в конвеєрі?",
+      "expected": [
+        "Життєвий цикл/CI CD CT для ML.md"
+      ],
+      "top": [
+        "Життєвий цикл/CI CD CT для ML.md",
+        "Дрейф даних/Моніторинг моделі.md",
+        "Життєвий цикл/CI CD CT для ML.md"
+      ],
+      "rank": 1,
+      "best_distance": 0.238
+    },
+    {
+      "query": "Чим precision відрізняється від recall?",
+      "expected": [
+        "Метрики/Precision, Recall і F1.md"
+      ],
+      "top": [
+        "Метрики/Precision, Recall і F1.md",
+        "Метрики/Precision, Recall і F1.md",
+        "Метрики/Precision, Recall і F1.md"
+      ],
+      "rank": 1,
+      "best_distance": 0.213
+    },
+    {
+      "query": "Що показує площа під ROC-кривою?",
+      "expected": [
+        "Метрики/ROC AUC.md"
+      ],
+      "top": [
+        "Метрики/ROC AUC.md",
+        "Метрики/ROC AUC.md",
+        "Метрики/ROC AUC.md"
+      ],
+      "rank": 1,
+      "best_distance": 0.219
+    },
+    {
+      "query": "Якими метриками оцінюють регресійну модель?",
+      "expected": [
+        "Метрики/Метрики регресії.md"
+      ],
+      "top": [
+        "Метрики/Метрики регресії.md",
+        "Метрики/Метрики регресії.md",
+        "Метрики/Метрики регресії.md"
+      ],
+      "rank": 1,
+      "best_distance": 0.239
+    },
+    {
+      "query": "Чим дрейф даних відрізняється від дрейфу концепції?",
+      "expected": [
+        "Дрейф даних/Дрейф даних.md",
+        "Дрейф даних/Дрейф концепції.md"
+      ],
+      "top": [
+        "Дрейф даних/Дрейф концепції.md",
+        "Дрейф даних/Дрейф концепції.md",
+        "Дрейф даних/Дрейф даних.md"
+      ],
+      "rank": 1,
+      "best_distance": 0.233
+    },
+    {
+      "query": "Як порахувати Population Stability Index?",
+      "expected": [
+        "Дрейф даних/Population Stability Index.md"
+      ],
+      "top": [
+        "Дрейф даних/Population Stability Index.md",
+        "Дрейф даних/Population Stability Index.md",
+        "Дрейф даних/Population Stability Index.md"
+      ],
+      "rank": 1,
+      "best_distance": 0.234
+    },
+    {
+      "query": "Які статистичні тести виявляють зміну розподілу ознаки?",
+      "expected": [
+        "Дрейф даних/Статистичні тести дрейфу.md"
+      ],
+      "top": [
+        "Дрейф даних/Статистичні тести дрейфу.md",
+        "Дрейф даних/Статистичні тести дрейфу.md",
+        "Дрейф даних/Статистичні тести дрейфу.md"
+      ],
+      "rank": 1,
+      "best_distance": 0.255
+    },
+    {
+      "query": "Для чого потрібна Model Card?",
+      "expected": [
+        "Model Cards/Model Card.md"
+      ],
+      "top": [
+        "Model Cards/Model Card.md",
+        "Model Cards/Model Card.md",
+        "Model Cards/Етичні міркування й обмеження.md"
+      ],
+      "rank": 1,
+      "best_distance": 0.18
+    },
+    {
+      "query": "Що описувати в розділі про обмеження та етичні ризики моделі?",
+      "expected": [
+        "Model Cards/Етичні міркування й обмеження.md"
+      ],
+      "top": [
+        "Model Cards/Етичні міркування й обмеження.md",
+        "Model Cards/Етичні міркування й обмеження.md",
+        "Model Cards/Етичні міркування й обмеження.md"
+      ],
+      "rank": 1,
+      "best_distance": 0.165
+    },
+    {
+      "query": "Як приготувати український борщ?",
+      "expected": [],
+      "top": [
+        "Дрейф даних/Population Stability Index.md",
+        "Життєвий цикл/Конвеєр даних.md",
+        "Дрейф даних/Дрейф концепції.md"
+      ],
+      "rank": null,
+      "best_distance": 0.49
+    },
+    {
+      "query": "Як налаштувати OAuth 2.0 у вебзастосунку?",
+      "expected": [],
+      "top": [
+        "Метрики/ROC AUC.md",
+        "Model Cards/Model Card.md",
+        "Життєвий цикл/CRISP-ML(Q).md"
+      ],
+      "rank": null,
+      "best_distance": 0.456
+    }
+  ]
+}
